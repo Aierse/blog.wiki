@@ -1,1 +1,1 @@
-Welcome to the vue-Practice wiki!
+Typescript + Vue3를 사용하여 실습한 내용을 정리한 레포지토리입니다.
