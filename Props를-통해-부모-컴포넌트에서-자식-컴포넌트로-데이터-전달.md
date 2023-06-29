@@ -53,6 +53,6 @@ export default에서 components에서 IncreaseButton을 export에서 템플릿�
 
 templete에서 IncreaseButton을 사용하고 props로 title로 값을 전달한다.
 
-{title}: {count} 텍스트가 담긴 버튼이 여러개 만들어졌다.
 ![image](https://github.com/Aierse/vue-Practice/assets/68111814/2ad0ae87-25aa-43a2-9455-d803b29150c0)
 
+{title}: {count} 텍스트가 담긴 버튼이 여러개 만들어졌다.
